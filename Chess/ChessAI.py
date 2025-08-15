@@ -1,15 +1,13 @@
 import random
 
-# --- AI Settings ---
-# These were moved from the config.yaml file
 AI_VERSION = "v4"
-DEPTH = 3  # The number of moves the engine looks ahead
+DEPTH = 3
 CHECKMATE_SCORE = 1000
 STALEMATE_SCORE = 0
 POSITIONAL_WEIGHT = 0.1
 CASTLING_SCORE = 1
 MOVE_REPETITION_PUNISH = 1
-# --- End of AI Settings ---
+
 
 
 knightScores = [[-50, -40, -30, -30, -30, -30, -40, -50],
